@@ -1,0 +1,109 @@
+Condensateur : 
+
+Un condensateur est un composant électronique élémentaire, constitué de deux armatures 
+conductrices (également appelées « électrodes ») en influence totale et séparées par un 
+isolant polarisable (ou « diélectrique »). Sa propriété principale est de pouvoir stocker des charges 
+électriques opposées sur ses armatures. La valeur absolue de ces charges est, en première 
+approximation, proportionnelle à la valeur absolue de la tension qui lui est appliquée. 
+En octobre 1745, le physicien Ewald Georg von Kleist de Poméranie en Allemagne, invente le 
+premier condensateur. Peu de temps après en janvier 1746, le physicien hollandais Pieter van 
+Musschenbroek le découvre aussi de façon indépendante. Il l'appelle bouteille de Leyde car 
+Musschenbroek travaillait alors à l'université de Leyde. 
+ Un condensateur est constitué fondamentalement de deux armatures conductrices appelées 
+« électrodes », très proches l'une de l'autre, séparées par un isolant appelé « diélectrique ». 
+La charge électrique emmagasinée par le condensateur est proportionnelle à la tension appliquée 
+entre ses deux armatures. Aussi, un tel composant est-il principalement caractérisé par 
+sa capacité, rapport entre sa charge et la tension. 
+La capacité C d’un condensateur se détermine essentiellement en fonction de la géométrie des 
+armatures et de la nature du ou des isolants ; la formule simplifiée suivante, davantage adaptée à 
+un condensateur plan, est souvent utilisée pour estimer sa valeur : 
+C=ε*(S/e) 
+où : 
+S désigne la surface des armatures en regard (qui s'exprime en mètres carrés, m2), 
+e la distance entre les armatures (mètres, m), 
+et ε la permittivité du diélectrique (farads par mètre, F/m). 
+
+ 
+
+Une bobine : 
+Une bobine, bobine d'inductance, solénoïde, auto-inductance, self-inductance ou 
+quelquefois self (par anglicisme) est un composant courant en électrotechnique et électronique. 
+Une bobine est constituée d'un enroulement de fil conducteur éventuellement autour d'un noyau 
+en matériau ferromagnétique qui peut être un assemblage de feuilles de tôle ou un bloc de ferrite. 
+Les physiciens et ingénieurs français l'appellent souvent par synecdoque « inductance », ce 
+terme désignant la propriété caractéristique de la bobine, qui est son opposition à la variation du 
+courant dans ses spires. 
+Une bobine d'arrêt de 20 mH avec noyau en ferrite.Bobine à air. 
+
+Circuit Inducteur:
+Un circuit inducteur est caractérisé par son inductance, qui est le rapport entre la tension et le 
+taux de variation du courant. Dans le Système international d'unités (SI), l'unité d'inductance est 
+le henry (H), du nom du scientifique américain du XIXe siècle, Joseph Henry. Dans la mesure des 
+circuits magnétiques, c'est l'équivalent du weber/ampère. Les inductances ont des valeurs qui 
+vont généralement de 1 µH (10^-6 H) à 20 H. De nombreuses inductances ont un noyau 
+magnétique en fer ou en ferrite à l'intérieur de la bobine, qui sert à augmenter le champ 
+magnétique et donc l'inductance. Avec les condensateurs et les résistances, les bobines 
+d'inductance sont l'un des trois éléments linéaires passifs qui composent les circuits électroniques. 
+Les bobines d'inductance sont largement utilisées dans les équipements électroniques à courant 
+alternatif (AC), en particulier dans les équipements radio. Elles peuvent être utilisées pour 
+bloquer le courant alternatif tout en laissant passer le courant continu, les inductances conçues à 
+cette fin sont appelées bobine d'arrêt. Elles sont également utilisées dans les filtres électroniques 
+pour séparer les signaux de différentes fréquences, et en combinaison avec des condensateurs 
+pour réaliser des circuits LC, utilisés pour ajuster les récepteurs de radio et de télévision. 
+
+ 
+
+Circuit RC : 
+Un circuit RC est un circuit électrique, composé d'une résistance et d'un condensateur montés 
+en série ou en parallèle. Dans leur configuration série, les circuits RC permettent de réaliser 
+des filtres électroniques passe-bas ou passe-haut. La constante de temps  τ d'un circuit RC est 
+donnée par le produit de la valeur de ces deux éléments. 
+Le circuit RC parallèle n'est pas intéressant à étudier avec des tensions ou courants continus. 
+D'après la loi des mailles, la tension aux bornes du condensateur est égale à la tension de la 
+source/générateur. La variation de cette tension étant nulle, celui-ci se charge très rapidement et 
+aucun courant ne passe plus dans le condensateur. Tout le courant passe dans la résistance, ce qui 
+rend ce circuit inutile. Le seul circuit RC à avoir le moindre intérêt est de loin le circuit RC série. 
+Un circuit LC  
+Un circuit LC est un circuit électrique contenant une bobine (L) et 
+un condensateur (Capacité). C'est ainsi qu'on obtient le phénomène de résonance 
+électrique. 
+Ce type de circuit est utilisé dans les filtres, les tuners et les mélangeurs de fréquences. Par 
+conséquent, son utilisation est répandue dans les transmissions sans fil en radiodiffusion, autant 
+pour l'émission que la réception. 
+Résonance électrique 
+Le phénomène de résonance électrique se produit dans un circuit électrique à 
+une fréquence de résonance donnée où les parties imaginaires des impédance ou admittance des 
+éléments de circuit s'annulent. Dans certains circuits, la résonance électrique a lieu lorsque 
+
+
+l'impédance entre l'entrée et la sortie du circuit est près de zéro et la fonction de transfert est près 
+de l'unité. Les circuits résonants comportent des retentissements et peuvent générer de plus hautes 
+tensions et courants que ceux qu'ils reçoivent, ce qui les rend utiles pour la transmission sans fil. 
+Dans un circuit composé de condensateurs et de bobines, le champ magnétique dans une bobine 
+induit un courant électrique dans les enroulements de cette bobine pour charger un condensateur. 
+Lorsqu'il se décharge, le condensateur produit un courant électrique qui renforce le champ 
+magnétique dans la bobine. Ce processus est répété continuellement, de façon comparable au 
+processus de balancement d'un pendule mécanique. Dans certains cas, la résonance a lieu lorsque 
+les réactances de bobine et de condensateur sont de magnitudes égales, de sorte que l'énergie 
+électrique oscille entre le champ magnétique de la bobine et le champ électrique du condensateur. 
+
+ 
+
+Onde mécanique : 
+Une onde mécanique est une perturbation qui se propage à travers un milieu matériel (comme 
+l'air, l'eau ou un solide) en transportant de l'énergie, mais pas de matière. Ce phénomène implique 
+une déformation locale et temporaire des propriétés du milieu (pression, densité, etc.) qui se 
+propage de proche en proche sans que le milieu lui-même ne soit déplacé globalement.  
+Caractéristiques principales d’une onde mécanique: 
+ Milieu matériel necessaire : 
+Contrairement aux ondes électromagnétiques, une onde mécanique ne peut pas se 
+propager dans le vide et nécessite un support physique pour se déplacer.  
+ Transport d'énergie : 
+L'onde transporte de l'énergie depuis la source de la perturbation à travers le milieu.  
+ Pas de transport de matière : 
+La perturbation se déplace, mais le milieu reste en place ; les particules du milieu 
+effectuent seulement des mouvements locaux.  
+ Perturbation : 
+Il s'agit d'une modification temporaire des propriétés du milieu, comme une vibration.  
+
+ 
